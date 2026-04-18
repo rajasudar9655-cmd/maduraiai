@@ -1,0 +1,8 @@
+{
+  "name": "Madurai Info AI",
+  "description": "An intelligent smart city assistant for Madurai, providing information on temples, food, transport, and more with bilingual support.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
